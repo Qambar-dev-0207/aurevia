@@ -1,0 +1,16 @@
+{
+  "name": "aurevia-showcase",
+  "version": "1.0.0",
+  "description": "Showcase gallery for Aurevia Verdant Jewelry Studio design screens",
+  "main": "index.html",
+  "scripts": {
+    "setup-site": "node setup_site.js",
+    "move-files": "node move_temp_files.js",
+    "dev": "vite --port 8003",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

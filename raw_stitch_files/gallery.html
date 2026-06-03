@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUREVIA | Verdant Jewelry Studio - Showcase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background decorative morphing bubble -->
+  <div class="organic-bg"></div>
+
+  <!-- Header Section -->
+  <header class="container dashboard-header">
+    <div class="project-meta-pill">
+      <span>PROJECT DASHBOARD</span>
+      <div class="project-meta-sep"></div>
+      <span>ID: 11873760307235895017</span>
+    </div>
+    <h1 class="text-display-lg rose-gold-text font-serif">Aurevia</h1>
+    <p class="text-label-md" style="color: var(--color-primary); font-size: 14px; margin-top: -10px; margin-bottom: 16px;">Verdant Jewelry Studio</p>
+    <p class="dashboard-desc">
+      A curated collection of UI screens, design patterns, and front-end layouts generated for Aurevia Studio—an organic, feminine luxury jewelry brand.
+    </p>
+
+    <!-- Navigation Tabs -->
+    <div class="nav-tabs">
+      <button class="nav-tab-btn active" onclick="switchMainTab('screens-tab', this)">
+        <span class="material-symbols-outlined" style="vertical-align: middle; margin-right: 6px;">grid_view</span>Project Screens
+      </button>
+      <button class="nav-tab-btn" onclick="switchMainTab('design-tab', this)">
+        <span class="material-symbols-outlined" style="vertical-align: middle; margin-right: 6px;">palette</span>Design System
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Areas -->
+  <main class="container" style="padding-bottom: 120px;">
+
+    <!-- SCREENS GALLERY TAB -->
+    <section id="screens-tab" class="page-content-section active">
+      <div class="section-title-wrap">
+        <span class="section-pretitle">Interactive Gallery</span>
+        <h2 class="section-main-title">Fidelity Screens</h2>
+        <p class="section-desc">View and compare the responsive HTML/CSS designs side-by-side with the high-resolution design screenshots.</p>
+      </div>
+
+      <div class="screens-grid">
+        
+        <!-- Screen 1: ChatGPT Reference Image -->
+        <article class="neomorphic-card">
+          <div class="screen-card-img-wrap">
+            <img class="screen-card-img" src="screens/chatgpt_image/screen.png" alt="ChatGPT Reference Image">
+          </div>
+          <div class="screen-card-body">
+            <span class="tag-pill" style="background-color: #ebefe9; color: var(--color-text-muted);">REF IMAGE</span>
+            <h3 class="screen-card-title">ChatGPT Image</h3>
+            <p class="screen-card-desc">Reference style guide upload generated on May 27, 2026, showcasing the initial design concept, color scheme, and typography expectations.</p>
+            <div class="screen-card-actions">
+              <button class="neomorphic-btn screen-card-btn" onclick="openFullscreenImage('screens/chatgpt_image/screen.png', 'ChatGPT Image', '11730328893363539933')">
+                <span class="material-symbols-outlined">zoom_in</span>View Reference
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Screen 3: Exquisite Heritage -->
+        <article class="neomorphic-card">
+          <div class="screen-card-img-wrap">
+            <img class="screen-card-img" src="screens/exquisite_heritage/screen.png" alt="The Exquisite Heritage Screen">
+          </div>
+          <div class="screen-card-body">
+            <span class="tag-pill">STITCH GENERATED</span>
+            <h3 class="screen-card-title">The Exquisite Heritage</h3>
+            <p class="screen-card-desc">An editorial narrative layout detailing the brand's history, the craftsmanship process, and master design team. Features soft borders and fluid shapes.</p>
+            <div class="screen-card-actions">
+              <button class="neomorphic-btn neomorphic-btn-primary screen-card-btn" onclick="openSplitViewer('screens/exquisite_heritage/code.html', 'screens/exquisite_heritage/screen.png', 'The Exquisite Heritage', '83fd07fee630451c9577dc82428f4dd2')">
+                <span class="material-symbols-outlined">splitscreen</span>Interactive Compare
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Screen 4: Bespoke Luxury Home -->
+        <article class="neomorphic-card">
+          <div class="screen-card-img-wrap">
+            <img class="screen-card-img" src="screens/bespoke_luxury_home/screen.png" alt="Bespoke Luxury Home Screen">
+          </div>
+          <div class="screen-card-body">
+            <span class="tag-pill">STITCH GENERATED</span>
+            <h3 class="screen-card-title">Bespoke Luxury Home</h3>
+            <p class="screen-card-desc">A premium showcase landing page featuring a slider-inspired hero element, curated product grid, and interactive neomorphic collection preview slots.</p>
+            <div class="screen-card-actions">
+              <button class="neomorphic-btn neomorphic-btn-primary screen-card-btn" onclick="openSplitViewer('screens/bespoke_luxury_home/code.html', 'screens/bespoke_luxury_home/screen.png', 'Bespoke Luxury Home', 'bfb32ba085334520a1e081bdf68c1af8')">
+                <span class="material-symbols-outlined">splitscreen</span>Interactive Compare
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Screen 5: Signature Detail -->
+        <article class="neomorphic-card">
+          <div class="screen-card-img-wrap">
+            <img class="screen-card-img" src="screens/signature_detail/screen.png" alt="Signature Detail Screen">
+          </div>
+          <div class="screen-card-body">
+            <span class="tag-pill">STITCH GENERATED</span>
+            <h3 class="screen-card-title">Signature Detail</h3>
+            <p class="screen-card-desc">The high-end product display screen, featuring details of individual bespoke pieces, gemstone configurations, and layered glass drawer summaries.</p>
+            <div class="screen-card-actions">
+              <button class="neomorphic-btn neomorphic-btn-primary screen-card-btn" onclick="openSplitViewer('screens/signature_detail/code.html', 'screens/signature_detail/screen.png', 'Signature Detail', '6850fe458f9c45b782ae8c5ae0765805')">
+                <span class="material-symbols-outlined">splitscreen</span>Interactive Compare
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Screen 6: Bespoke Collections -->
+        <article class="neomorphic-card">
+          <div class="screen-card-img-wrap">
+            <img class="screen-card-img" src="screens/bespoke_collections/screen.png" alt="Bespoke Collections Screen">
+          </div>
+          <div class="screen-card-body">
+            <span class="tag-pill">STITCH GENERATED</span>
+            <h3 class="screen-card-title">Bespoke Collections</h3>
+            <p class="screen-card-desc">An interactive portfolio catalog for sorting collections by stones, seasons, or jewelry types, featuring glassmorphic hover overlays and product tags.</p>
+            <div class="screen-card-actions">
+              <button class="neomorphic-btn neomorphic-btn-primary screen-card-btn" onclick="openSplitViewer('screens/bespoke_collections/code.html', 'screens/bespoke_collections/screen.png', 'Bespoke Collections', '55129913006649cd8d51652be477454a')">
+                <span class="material-symbols-outlined">splitscreen</span>Interactive Compare
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DESIGN SYSTEM TAB -->
+    <section id="design-tab" class="page-content-section">
+      <div class="section-title-wrap">
+        <span class="section-pretitle">Design Tokens</span>
+        <h2 class="section-main-title">Ethereal Luminance</h2>
+        <p class="section-desc">The brand style rules based on minimalism, pearl textures, sage leaves, and rose gold depth. Click on color hex codes to copy them.</p>
+      </div>
+
+      <!-- Colors Section -->
+      <div class="design-section">
+        <h3 class="design-section-title">Color Palette</h3>
+        
+        <h4 style="font-family: var(--font-display); font-size: 18px; color: var(--color-secondary); margin-bottom: 12px;">Core Brand Colors</h4>
+        <div class="swatch-grid">
+          <div class="swatch-card" onclick="copyHex('#FAF9F6', this)">
+            <div class="swatch-color" style="background-color: #FAF9F6; border: 1px solid #e1e6df;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Ivory (Background)</div>
+              <div class="swatch-hex">#FAF9F6</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#B7C9B8', this)">
+            <div class="swatch-color" style="background-color: #B7C9B8;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Sage Green (Primary)</div>
+              <div class="swatch-hex">#B7C9B8</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#D9E3D8', this)">
+            <div class="swatch-color" style="background-color: #D9E3D8;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Soft Mint (Accent)</div>
+              <div class="swatch-hex">#D9E3D8</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#DCC1B0', this)">
+            <div class="swatch-color" style="background-color: #DCC1B0;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Rose Gold (Highlight)</div>
+              <div class="swatch-hex">#DCC1B0</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#F5D6C6', this)">
+            <div class="swatch-color" style="background-color: #F5D6C6;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Soft Peach (Accent)</div>
+              <div class="swatch-hex">#F5D6C6</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#6B706B', this)">
+            <div class="swatch-color" style="background-color: #6B706B;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Olive Grey (Text)</div>
+              <div class="swatch-hex">#6B706B</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+        </div>
+
+        <h4 style="font-family: var(--font-display); font-size: 18px; color: var(--color-secondary); margin-top: 36px; margin-bottom: 12px;">Surface Containers (Neomorphic Spectrum)</h4>
+        <div class="swatch-grid">
+          <div class="swatch-card" onclick="copyHex('#f6fbf4', this)">
+            <div class="swatch-color" style="background-color: #f6fbf4; border: 1px solid #e1e6df;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface Default</div>
+              <div class="swatch-hex">#f6fbf4</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#ffffff', this)">
+            <div class="swatch-color" style="background-color: #ffffff; border: 1px solid #e1e6df;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface Lowest</div>
+              <div class="swatch-hex">#ffffff</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#f0f5ee', this)">
+            <div class="swatch-color" style="background-color: #f0f5ee;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface Low</div>
+              <div class="swatch-hex">#f0f5ee</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#ebefe9', this)">
+            <div class="swatch-color" style="background-color: #ebefe9;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface Container</div>
+              <div class="swatch-hex">#ebefe9</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#e5e9e3', this)">
+            <div class="swatch-color" style="background-color: #e5e9e3;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface High</div>
+              <div class="swatch-hex">#e5e9e3</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+          <div class="swatch-card" onclick="copyHex('#dfe4dd', this)">
+            <div class="swatch-color" style="background-color: #dfe4dd;"></div>
+            <div class="swatch-info">
+              <div class="swatch-name">Surface Highest</div>
+              <div class="swatch-hex">#dfe4dd</div>
+            </div>
+            <div class="copied-toast">Copied!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Typography Section -->
+      <div class="design-section">
+        <h3 class="design-section-title">Typography Pairings</h3>
+        
+        <div class="font-preview-row">
+          <div class="font-preview-meta">
+            <div class="font-meta-name">Display Large</div>
+            <div class="font-meta-details">Bodoni Moda<br>72px / Light / -0.02em</div>
+          </div>
+          <div class="font-preview-text text-display-lg" style="font-size: 52px; line-height: 1.1;">
+            Aurevia Heritage
+          </div>
+        </div>
+
+        <div class="font-preview-row">
+          <div class="font-preview-meta">
+            <div class="font-meta-name">Headline Large</div>
+            <div class="font-meta-details">Bodoni Moda<br>48px / Regular</div>
+          </div>
+          <div class="font-preview-text text-headline-lg" style="font-size: 38px;">
+            The Visionary Touch of Design
+          </div>
+        </div>
+
+        <div class="font-preview-row">
+          <div class="font-preview-meta">
+            <div class="font-meta-name">Body Large</div>
+            <div class="font-meta-details">Plus Jakarta Sans<br>18px / Regular / 1.75</div>
+          </div>
+          <div class="font-preview-text text-body-lg" style="color: var(--color-text-muted);">
+            A narrative woven in gold and stone, guided by the visionary hands of female artisans. Every piece begins as a whisper of inspiration.
+          </div>
+        </div>
+
+        <div class="font-preview-row">
+          <div class="font-preview-meta">
+            <div class="font-meta-name">Label Medium</div>
+            <div class="font-meta-details">Plus Jakarta Sans<br>12px / 600 / 0.2em / Uppercase</div>
+          </div>
+          <div class="font-preview-text text-label-md" style="color: var(--color-primary);">
+            Bespoke Limited Collections
+          </div>
+        </div>
+      </div>
+
+      <!-- Depth and Elevation Section -->
+      <div class="design-section">
+        <h3 class="design-section-title">Neomorphic Elevation & Depth</h3>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; margin-top: 24px;">
+          <div style="background: var(--color-surface-lowest); border-radius: 2rem; padding: 40px; box-shadow: var(--shadow-card); border: 1px solid rgba(255,255,255,0.5); text-align: center;">
+            <div class="font-meta-name" style="margin-bottom: 12px;">Soft Extrusion (Pushed Up)</div>
+            <p style="font-size: 13px; color: var(--color-text-muted); line-height: 1.5;">
+              Shadow Top-Left: -8px -8px 20px #FFFFFF<br>
+              Shadow Bottom-Right: 8px 8px 20px #E8E4D9
+            </p>
+          </div>
+          <div style="background: var(--color-surface-lowest); border-radius: 2rem; padding: 40px; box-shadow: var(--shadow-neomorphic-in); text-align: center;">
+            <div class="font-meta-name" style="margin-bottom: 12px;">Recessed (Inset Depth)</div>
+            <p style="font-size: 13px; color: var(--color-text-muted); line-height: 1.5;">
+              Shadow Top-Left: inset -4px -4px 10px #FFFFFF<br>
+              Shadow Bottom-Right: inset 4px 4px 10px #D4D9D2
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SPLIT PREVIEW MODAL -->
+  <div class="modal-overlay" id="split-viewer-modal">
+    <div class="modal-container">
+      
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-subtitle" id="modal-screen-id">SCREEN ID: --</span>
+          <h2 class="modal-title" id="modal-screen-title">Screen Title</h2>
+        </div>
+        <div class="modal-controls">
+          <button class="device-toggle-btn active" onclick="setDeviceMode('desktop', this)">
+            <span class="material-symbols-outlined" style="font-size: 18px;">desktop_windows</span>Desktop
+          </button>
+          <button class="device-toggle-btn" onclick="setDeviceMode('tablet', this)">
+            <span class="material-symbols-outlined" style="font-size: 18px;">tablet_mac</span>Tablet
+          </button>
+          <button class="device-toggle-btn" onclick="setDeviceMode('mobile', this)">
+            <span class="material-symbols-outlined" style="font-size: 18px;">phone_iphone</span>Mobile
+          </button>
+          <button class="modal-close" onclick="closeSplitViewer()">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        
+        <!-- Sidebar controls and source code viewer -->
+        <aside class="modal-sidebar">
+          <h4 class="sidebar-title">Screen Details</h4>
+          <div class="sidebar-meta">
+            <div class="meta-row">
+              <span class="meta-label">Framework</span>
+              <span class="meta-value" style="color: var(--color-primary);">HTML / Tailwind</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Theme</span>
+              <span class="meta-value">Ethereal Luminance</span>
+            </div>
+          </div>
+
+          <div class="sidebar-tabs">
+            <button class="sidebar-tab-btn active" id="tab-info-btn" onclick="switchSidebarTab('info')">Details</button>
+            <button class="sidebar-tab-btn" id="tab-code-btn" onclick="switchSidebarTab('code')">Source Code</button>
+          </div>
+
+          <!-- Info panel -->
+          <div class="tab-content active" id="sidebar-tab-info">
+            <p class="sidebar-text" id="modal-screen-desc">
+              This details pane shows metadata and notes regarding the generated code structure. You can interact with the live page on the left panel (responsive sizing is supported).
+            </p>
+          </div>
+
+          <!-- Code panel -->
+          <div class="tab-content" id="sidebar-tab-code" style="height: 100%; display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <span style="font-size: 11px; font-weight: bold; color: var(--color-text-muted);">RAW HTML</span>
+              <button class="copy-raw-btn" onclick="copyRawCode()">
+                <span class="material-symbols-outlined" style="font-size: 14px;">content_copy</span>Copy Code
+              </button>
+            </div>
+            <div style="position: relative; height: calc(100% - 30px); border-radius: 1rem; overflow: hidden; border: 1px solid var(--color-surface-container);">
+              <pre class="code-container" id="code-viewer-pre">Loading code...</pre>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main content: Side-by-side Live vs Design Comparison -->
+        <div class="modal-content-area">
+          <div class="preview-wrapper desktop" id="preview-viewport">
+            
+            <!-- Left Pane: Live HTML Rendering -->
+            <div class="preview-pane">
+              <div class="pane-header">
+                <span>LIVE PREVIEW (INTERACTIVE)</span>
+                <span class="material-symbols-outlined" style="font-size: 16px; color: var(--color-primary);">language</span>
+              </div>
+              <div class="pane-content">
+                <iframe class="preview-iframe" id="modal-preview-iframe" src=""></iframe>
+              </div>
+            </div>
+
+            <!-- Right Pane: Design Reference Screenshot -->
+            <div class="preview-pane">
+              <div class="pane-header">
+                <span>STITCH REFERENCE SCREENSHOT</span>
+                <span class="material-symbols-outlined" style="font-size: 16px; color: var(--color-primary);">image</span>
+              </div>
+              <div class="pane-content">
+                <img class="preview-image" id="modal-preview-img" src="" alt="Stitch Reference Screenshot">
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- SINGLE IMAGE ZOOM MODAL -->
+  <div class="modal-overlay" id="image-viewer-modal">
+    <div class="modal-container" style="max-width: 900px; height: 80vh; border-radius: 2rem;">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <span class="modal-subtitle" id="image-modal-subtitle">REF IMAGE</span>
+          <h2 class="modal-title" id="image-modal-title">Reference Image</h2>
+        </div>
+        <button class="modal-close" onclick="closeFullscreenImage()">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div class="modal-body" style="background: #f0f3ef; padding: 24px; display: flex; align-items: center; justify-content: center; overflow: auto;">
+        <img id="image-modal-img" src="" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" alt="Zoomed Screenshot">
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="global-toast" style="position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--color-primary); color: #fff; padding: 12px 28px; border-radius: 9999px; font-weight: 600; font-size: 13px; letter-spacing: 0.05rem; box-shadow: 0 10px 25px rgba(82,98,84,0.3); opacity: 0; pointer-events: none; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); z-index: 2000; display: flex; align-items: center; gap: 8px;">
+    <span class="material-symbols-outlined" style="font-size: 18px;">check_circle</span>
+    <span id="global-toast-text">Text copied!</span>
+  </div>
+
+  <!-- Global scripts -->
+  <script>
+    // Tab switching: Screens vs Design System
+    function switchMainTab(tabId, btnElement) {
+      // Hide all panels
+      document.querySelectorAll('.page-content-section').forEach(el => el.classList.remove('active'));
+      // Show target panel
+      document.getElementById(tabId).classList.add('active');
+
+      // Update button highlights
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => btn.classList.remove('active'));
+      btnElement.classList.add('active');
+    }
+
+    // Swatches copying utility
+    function copyHex(hex, card) {
+      navigator.clipboard.writeText(hex).then(() => {
+        // Show local swatch toast
+        const toast = card.querySelector('.copied-toast');
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 1500);
+
+        // Show global toast
+        showToast(`Copied color hex: ${hex}`);
+      });
+    }
+
+    // Show Global Toast
+    function showToast(text) {
+      const toast = document.getElementById('global-toast');
+      const toastText = document.getElementById('global-toast-text');
+      toastText.innerText = text;
+      
+      toast.style.opacity = '1';
+      toast.style.transform = 'translateX(-50%) translateY(0)';
+      
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateX(-50%) translateY(100px)';
+      }, 2500);
+    }
+
+    // Modal Control: Single Image Viewer
+    function openFullscreenImage(imgSrc, title, screenId) {
+      document.getElementById('image-modal-img').src = imgSrc;
+      document.getElementById('image-modal-title').innerText = title;
+      document.getElementById('image-modal-subtitle').innerText = `ID: ${screenId}`;
+      document.getElementById('image-viewer-modal').classList.add('active');
+    }
+
+    function closeFullscreenImage() {
+      document.getElementById('image-viewer-modal').classList.remove('active');
+    }
+
+    // Modal Control: Side-by-side Split Viewer
+    let currentRawCodeText = '';
+
+    function openSplitViewer(htmlUrl, imgUrl, title, screenId) {
+      // Update titles
+      document.getElementById('modal-screen-title').innerText = title;
+      document.getElementById('modal-screen-id').innerText = `SCREEN ID: ${screenId}`;
+      
+      // Load sources
+      document.getElementById('modal-preview-iframe').src = htmlUrl;
+      document.getElementById('modal-preview-img').src = imgUrl;
+
+      // Update descriptions
+      let desc = '';
+      if (title.includes('Heritage')) {
+        desc = 'This screen describes AUREVIA\'s rich brand history and values. Key elements include the morphing organic jewelry background mask, soft inset text boxes, editorial Bodoni fonts, and glassmorphic headers. Responsiveness transitions to full stacked cards on small device screens.';
+      } else if (title.includes('Luxury Home')) {
+        desc = 'The primary marketplace landing page. Focuses on premium products displaying neomorphic shadows and double borders. Features a header nav that shifts shadow on-scroll, detailed overlay category triggers, and responsive layout wraps.';
+      } else if (title.includes('Signature Detail')) {
+        desc = 'A high-end product display screen that showcases specific gems and settings. Focuses on physical presence, with a beautiful slide-in drawer layout on details expansion, and rounded image borders matching the natural gemstone shapes.';
+      } else if (title.includes('Collections')) {
+        desc = 'An extensive filtering catalog. Provides interactive glass cards with hover states, tags, and categorical sorting. Uses Plus Jakarta Sans for clean listings, and rounded grids that collapse gracefully on mobile screens.';
+      }
+      document.getElementById('modal-screen-desc').innerText = desc;
+
+      // Reset sidebar tabs and device sizing
+      switchSidebarTab('info');
+      setDeviceMode('desktop', document.querySelector('.device-toggle-btn'));
+
+      // Fetch source code for code tab
+      const codePre = document.getElementById('code-viewer-pre');
+      codePre.innerText = 'Loading source code...';
+      currentRawCodeText = '';
+
+      fetch(htmlUrl)
+        .then(response => {
+          if (!response.ok) throw new Error('Could not fetch source file');
+          return response.text();
+        })
+        .then(text => {
+          currentRawCodeText = text;
+          // Escape HTML characters for rendering inside pre
+          const escaped = text
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#039;");
+          codePre.innerHTML = escaped;
+        })
+        .catch(err => {
+          codePre.innerText = `Failed to load source code: ${err.message}`;
+        });
+
+      // Show Modal
+      document.getElementById('split-viewer-modal').classList.add('active');
+    }
+
+    function closeSplitViewer() {
+      document.getElementById('split-viewer-modal').classList.remove('active');
+      // Clear iframe src to stop background loading
+      document.getElementById('modal-preview-iframe').src = '';
+    }
+
+    // Modal tabs controller
+    function switchSidebarTab(tabId) {
+      document.querySelectorAll('.modal-sidebar .tab-content').forEach(el => el.style.display = 'none');
+      document.getElementById(`sidebar-tab-${tabId}`).style.display = 'block';
+
+      document.getElementById('tab-info-btn').classList.remove('active');
+      document.getElementById('tab-code-btn').classList.remove('active');
+      document.getElementById(`tab-${tabId}-btn`).classList.add('active');
+    }
+
+    // Copy raw code button
+    function copyRawCode() {
+      if (!currentRawCodeText) {
+        showToast('Code is not loaded yet');
+        return;
+      }
+      navigator.clipboard.writeText(currentRawCodeText).then(() => {
+        showToast('Source HTML copied to clipboard!');
+      });
+    }
+
+    // Device size toggle
+    function setDeviceMode(mode, btnElement) {
+      const viewport = document.getElementById('preview-viewport');
+      viewport.className = `preview-wrapper ${mode}`;
+
+      document.querySelectorAll('.device-toggle-btn').forEach(btn => btn.classList.remove('active'));
+      btnElement.classList.add('active');
+    }
+
+    // Close modals on clicking overlay background
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+      overlay.addEventListener('click', function(e) {
+        if (e.target === this) {
+          if (this.id === 'split-viewer-modal') {
+            closeSplitViewer();
+          } else if (this.id === 'image-viewer-modal') {
+            closeFullscreenImage();
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUREVIA.studio - Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error-container": "#ffdad6",
+                "surface-tint": "#526254",
+                "surface-container-highest": "#dfe4dd",
+                "primary-fixed-dim": "#b9cbba",
+                "on-tertiary-container": "#5d4f36",
+                "on-tertiary-fixed-variant": "#52452c",
+                "secondary-fixed-dim": "#dcc1b0",
+                "on-secondary-fixed-variant": "#564336",
+                "primary-fixed": "#d5e7d6",
+                "surface-dim": "#d7dbd5",
+                "surface-container-low": "#f0f5ee",
+                "on-secondary": "#ffffff",
+                "on-primary-container": "#455548",
+                "on-background": "#181d19",
+                "tertiary-fixed-dim": "#d7c4a4",
+                "on-surface": "#181d19",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#3b4b3e",
+                "surface-container": "#ebefe9",
+                "primary-container": "#b7c9b8",
+                "on-tertiary-fixed": "#241a06",
+                "surface": "#f6fbf4",
+                "on-surface-variant": "#434843",
+                "on-secondary-fixed": "#27180e",
+                "on-secondary-container": "#756052",
+                "on-error-container": "#93000a",
+                "inverse-primary": "#b9cbba",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#faddcb",
+                "surface-container-high": "#e5e9e3",
+                "on-tertiary": "#ffffff",
+                "background": "#f6fbf4",
+                "surface-bright": "#f6fbf4",
+                "inverse-on-surface": "#eef2ec",
+                "tertiary": "#6b5c42",
+                "primary": "#526254",
+                "inverse-surface": "#2d322e",
+                "on-error": "#ffffff",
+                "error": "#ba1a1a",
+                "outline": "#737872",
+                "secondary": "#6f5a4c",
+                "on-primary-fixed": "#101f14",
+                "tertiary-fixed": "#f4e0be",
+                "tertiary-container": "#d5c2a2",
+                "outline-variant": "#c3c8c1",
+                "secondary-fixed": "#faddcb",
+                "surface-variant": "#dfe4dd"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "gutter": "32px",
+                "container-max": "1280px",
+                "stack-md": "16px",
+                "edge-margin-desktop": "64px",
+                "stack-sm": "8px",
+                "stack-lg": "32px",
+                "edge-margin-mobile": "24px",
+                "section-gap": "120px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-lg-mobile": [
+                        "Bodoni Moda"
+                ],
+                "body-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "body-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-md": [
+                        "Bodoni Moda"
+                ],
+                "display-lg": [
+                        "Bodoni Moda"
+                ],
+                "headline-lg": [
+                        "Bodoni Moda"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "display-lg": [
+                        "72px",
+                        {
+                                "lineHeight": "84px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style type="text/tailwindcss">
+        @layer utilities {
+          .glass-panel {
+            @apply bg-surface-container-lowest/80 backdrop-blur-2xl border border-white/40;
+          }
+          .neomorphic-card {
+            @apply bg-surface-container-lowest shadow-[-15px_-15px_35px_rgba(255,255,255,0.9),15px_15px_35px_rgba(183,201,184,0.4)] rounded-[2rem] overflow-hidden transition-all duration-500 border border-white/50;
+          }
+          .neomorphic-card:hover {
+             @apply shadow-[-20px_-20px_45px_rgba(255,255,255,1),20px_20px_45px_rgba(183,201,184,0.5)] border-white -translate-y-2;
+          }
+          .rose-gold-gradient {
+            @apply bg-gradient-to-br from-[#faddcb] to-[#dcc1b0];
+          }
+          .rose-gold-text {
+            @apply text-transparent bg-clip-text bg-gradient-to-r from-[#dcc1b0] to-[#bfa08e];
+          }
+          .organic-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            animation: morph 12s ease-in-out infinite alternate;
+          }
+          @keyframes morph {
+            0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+          }
+          .neomorphic-btn {
+            @apply bg-surface-container-lowest shadow-[-5px_-5px_15px_rgba(255,255,255,0.8),5px_5px_15px_rgba(183,201,184,0.3)] transition-all duration-300;
+          }
+          .neomorphic-btn:hover {
+            @apply shadow-[-8px_-8px_20px_rgba(255,255,255,0.9),8px_8px_20px_rgba(183,201,184,0.4)] scale-105;
+          }
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-background font-body-md text-body-md antialiased overflow-x-hidden min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-3xl transition-all duration-300 shadow-[0_4px_30px_rgba(0,0,0,0.05)] border-b border-white/10" id="main-nav">
+<div class="flex justify-between items-center w-full px-edge-margin-mobile md:px-edge-margin-desktop py-6 max-w-container-max mx-auto">
+<!-- Mobile Menu Button (Hidden on Desktop) -->
+<button class="md:hidden text-primary hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<!-- Brand Logo -->
+<a class="font-headline-md text-[28px] tracking-[0.2em] text-primary" href="index.html">AUREVIA<span class="text-secondary font-body-md text-[14px] tracking-normal italic ml-1">.studio</span></a>
+<!-- Navigation Links (Hidden on Mobile) -->
+<nav class="hidden md:flex gap-10 items-center font-label-md text-[13px] tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Collections</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Bespoke</a>
+<a class="text-primary font-semibold border-b border-primary pb-1 active-nav" href="index.html">Heritage</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Contact</a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex gap-6 items-center">
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 hover:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 hover:scale-95 transition-transform duration-200 hidden md:block">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-[120px] pb-section-gap">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop min-h-[85vh] flex items-center relative mb-32">
+<!-- Decorative Background Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary-container/20 rounded-full blur-[150px] -z-10 pointer-events-none"></div>
+<div class="relative w-full flex flex-col md:flex-row items-center justify-center pt-10 pb-20">
+<div class="w-full md:w-3/5 md:absolute md:right-0 md:top-1/2 md:-translate-y-1/2 z-10 order-2 md:order-1 mt-16 md:mt-0">
+<!-- Image container -->
+<div class="organic-shape overflow-hidden shadow-[-20px_-20px_60px_rgba(255,255,255,0.9),20px_20px_60px_rgba(183,201,184,0.6)] border-[12px] border-surface-container-lowest w-full max-w-[700px] aspect-square md:aspect-[4/5] mx-auto relative bg-surface-container-lowest">
+<img alt="AUREVIA.studio elaborate logo featuring a stylized letter A intertwined with a female profile, floral elements, pearls, gems, and a handbag in soft sage, blush pink, and rose gold tones" class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-[10s] ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD70BEpJxS55zxT5kPbQVdBgEzRnZSKNWsHvS1pgxcl8qsYabdri-e6z4Jw4qSYaXysnk0KDb1SxVyRGzovrKBc_GbwbgFLC9bvCCtogOIHgS86NqcfUZggvy4-LIjQwdUSabqHMiXFKYMSoOVKVz8EJnQYmyxV4ufDT85IO-fXpvejYC3bN3KZ7W2rxToH0FSm28Axo2VO-6YCHgia_GeNlwAdCgQoNbgSIPMLGsQqoUiV3QiWWqNBO_-kHJTmfJ0Uas5-I-YANj6n"/>
+</div>
+</div>
+<div class="w-full md:w-1/2 z-20 md:absolute md:left-0 md:top-1/2 md:-translate-y-1/2 order-1 md:order-2">
+<!-- Text container overlapping -->
+<div class="glass-panel p-10 md:p-16 rounded-[2.5rem] shadow-[-15px_-15px_40px_rgba(255,255,255,0.95),20px_20px_50px_rgba(183,201,184,0.5)] relative bg-surface-container-lowest/85 backdrop-blur-2xl border border-white/60 w-full max-w-xl mx-auto md:mx-0">
+<span class="inline-block px-6 py-2.5 rounded-full neomorphic-btn text-primary font-label-md text-[11px] tracking-[0.25em] mb-10 rose-gold-text font-bold uppercase">Our Heritage</span>
+<h1 class="font-display-lg text-[52px] md:text-[68px] leading-[1.05] text-on-background mb-8">
+                Crafting Elegance, <br/> <i class="rose-gold-text font-light tracking-tight">Defining Legacy</i>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-0 leading-relaxed max-w-sm">
+                A narrative woven in gold and stone, guided by the visionary hands of female artisans.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Chapter I Section -->
+<section class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop py-section-gap relative">
+<div class="absolute right-0 top-1/4 w-[500px] h-[500px] bg-secondary-container/30 rounded-full blur-[100px] -z-10 pointer-events-none"></div>
+<article class="flex flex-col md:flex-row items-center gap-16 lg:gap-24">
+<div class="w-full md:w-1/2 space-y-8 z-10">
+<span class="inline-block px-6 py-2.5 rounded-full neomorphic-btn text-primary font-label-md text-[11px] tracking-[0.25em] uppercase font-bold rose-gold-text">CHAPTER I</span>
+<h2 class="font-headline-lg text-[40px] md:text-[56px] text-on-background leading-tight">The <i class="rose-gold-text font-light">Visionary Touch</i></h2>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-6 leading-relaxed font-light">
+<p>
+                        AUREVIA was born from a singular desire: to translate the inherent grace and resilience of the feminine spirit into tangible forms of art. Our founder, envisioned a space where traditional craftsmanship met contemporary elegance.
+                    </p>
+<p>
+                        Every piece begins as a whisper of inspiration—a curve of a leaf, the soft hue of dawn, or the quiet strength of an architectural line. We believe that jewelry is not merely an accessory, but an intimate reflection of the wearer's own narrative.
+                    </p>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<div class="neomorphic-card group relative aspect-[4/5] rounded-[3rem]">
+<img alt="Artisan hands sketching a jewelry design on textured paper" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-[10s]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjW1pSi085fHeJJnaIbUk-8CE-IeNXudWrzJWFHXsXVoppSSUPqgsLD1N4WZlZ0_z8CufCuwL8n3SYLPBYwV0Ds7328hm__4U5EaLESDnAZHEA7dc4jHqey-Kc4PwW9L_1k0cLNH6_1FzihTS6-NxDQD71mLDy7MjO0gIx27QTVe1v5BIkGbUNPArNzuyhjagErogC5frKfw4jyb7Kqz6st4L3ZTZAZmIKe_Ltu4b012sF5L-CC-QihyEqVb7iQIROq_tX-0fiRkvh"/>
+</div>
+</div>
+</article>
+</section>
+<!-- Chapter II Section -->
+<section class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop py-section-gap relative">
+<div class="absolute left-0 bottom-1/4 w-[600px] h-[600px] bg-primary-container/30 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+<article class="flex flex-col md:flex-row-reverse items-center gap-16 lg:gap-24">
+<div class="w-full md:w-1/2 space-y-8 z-10">
+<span class="inline-block px-6 py-2.5 rounded-full neomorphic-btn text-primary font-label-md text-[11px] tracking-[0.25em] uppercase font-bold rose-gold-text">CHAPTER II</span>
+<h2 class="font-headline-lg text-[40px] md:text-[56px] text-on-background leading-tight">Mastery in <i class="rose-gold-text font-light">Detail</i></h2>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-6 leading-relaxed font-light">
+<p>
+                        In our studio, time slows down. We honor the meticulous, age-old techniques passed down through generations of master jewelers. The process is a meditation—a slow, deliberate shaping of precious metals and ethically sourced gems.
+                    </p>
+<p>
+                        Our female-led team of artisans brings a unique sensitivity to the workbench. There is a deep understanding of how a piece should rest against the collarbone, how it should catch the light as you move, and how it should feel—like a second skin.
+                    </p>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<div class="grid grid-cols-2 gap-8 relative">
+<div class="neomorphic-card group relative aspect-square mt-12 z-20 rounded-[2.5rem]">
+<img alt="Macro shot of jeweler tools and gold filings" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-[10s]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBThl0YdnrrJlk8-0DY46bC3zdFNEtkH38mB5qJQrS1Ao2RzpYUeKhDYlgBu7xPI4ZuAc7SlT4pkVwhMH-czG5Yt8PLjgKRXGGcUrh7HiHgCGyE0fIfb7JxF0A-zhVP05A0j4sPBp8kVXV6kd7CkAg--0FTb0-gGhNFp6Lx8ZLMziBwY5B1RYbLP5DO05K4_hbMR26BLLtKzBL0TQainmFfcHI7AXfaKv4pwz5aJRbWlXqT2r2Gc2778qGTK3nc4dwgsov5ob0nyTcv"/>
+</div>
+<div class="neomorphic-card group relative aspect-square mb-12 -ml-8 z-10 rounded-[2.5rem]">
+<img alt="Close up of a sparkling gemstone being set into a ring" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-[10s]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfCKU1Qsrckzq2p5w5ETSMd6zexOEZYbqUNgzphiCHIk8Ggj62HN40GHTKn7DoBgR0Q55TWPS_mzCt8VAR-l-zbCN07M_Ge3yPfmuoWN-ThkFm2AbUiItxWDKGYkKFFwqEcZvhPUjuggxzWFN8ylrSfM0b5rwRPkLbA8_s_1Y35UFB8P2-1CI4UH87m2PePgru2uf2gPaypL6KD1WqyCi68-PZS_nWLtjIel3bTXtRfikSjveo-96uA6EOrZheZdSlDWwgSV44ZVAW"/>
+</div>
+</div>
+</div>
+</article>
+</section>
+<!-- Quote Section -->
+<section class="py-24 text-center max-w-4xl mx-auto px-edge-margin-mobile">
+<div class="glass-panel p-12 md:p-20 rounded-[3rem] shadow-[-15px_-15px_40px_rgba(255,255,255,0.9),20px_20px_50px_rgba(183,201,184,0.4)] relative">
+<span class="material-symbols-outlined rose-gold-text text-5xl mb-8 opacity-60 font-light" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<blockquote class="font-display-lg text-3xl md:text-5xl text-on-background leading-[1.2] italic mb-10 font-light">
+                "We don't just make jewelry; we forge talismans for the modern woman, infusing each creation with intention, beauty, and quiet power."
+            </blockquote>
+<p class="font-label-md text-[11px] tracking-[0.25em] uppercase text-primary font-bold">
+                — Elena Rossi, Head Designer
+            </p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface w-full pt-24 pb-12 border-t border-primary-container/20">
+<div class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop flex flex-col md:flex-row justify-between items-start gap-16">
+<div class="flex flex-col gap-6 max-w-sm">
+<span class="font-headline-md text-3xl tracking-widest text-primary">AUREVIA<i class="rose-gold-text font-light text-xl">.studio</i></span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Ethereal Luminance in every piece. Crafted for the modern narrative, designed to be felt.</p>
+<div class="mt-8 text-outline font-body-md text-sm">
+                    © 2024 Aurevia Studio. All rights reserved.
+                </div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12 w-full md:w-auto">
+<div class="flex flex-col gap-5">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2 font-bold">EXPLORE</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Collections</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Bespoke</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Heritage</a>
+</div>
+<div class="flex flex-col gap-5">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2 font-bold">CONNECT</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Instagram</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Pinterest</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Journal</a>
+</div>
+<div class="flex flex-col gap-5 col-span-2 md:col-span-1">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2 font-bold">LEGAL</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle scroll effect for Nav Bar shadow
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-[0_10px_40px_rgba(183,201,184,0.15)]', 'bg-surface-container-lowest/90');
+                nav.classList.remove('bg-surface/80', 'shadow-[0_4px_30px_rgba(0,0,0,0.05)]');
+            } else {
+                nav.classList.remove('shadow-[0_10px_40px_rgba(183,201,184,0.15)]', 'bg-surface-container-lowest/90');
+                nav.classList.add('bg-surface/80', 'shadow-[0_4px_30px_rgba(0,0,0,0.05)]');
+            }
+        });
+    </script>
+</body></html>

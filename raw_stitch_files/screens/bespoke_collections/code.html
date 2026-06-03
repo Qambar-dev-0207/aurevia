@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUREVIA.studio - Bespoke Collections Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#52452c",
+                        "secondary": "#6f5a4c",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#5d4f36",
+                        "tertiary-fixed": "#f4e0be",
+                        "primary-fixed-dim": "#b9cbba",
+                        "inverse-surface": "#2d322e",
+                        "primary-container": "#b7c9b8",
+                        "background": "#f6fbf4",
+                        "inverse-primary": "#b9cbba",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d5e7d6",
+                        "on-secondary-fixed": "#27180e",
+                        "tertiary": "#6b5c42",
+                        "on-primary-fixed-variant": "#3b4b3e",
+                        "outline": "#737872",
+                        "on-secondary-fixed-variant": "#564336",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#faddcb",
+                        "on-primary-fixed": "#101f14",
+                        "surface-container-highest": "#dfe4dd",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#241a06",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d7dbd5",
+                        "surface-bright": "#f6fbf4",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary": "#526254",
+                        "on-surface-variant": "#434843",
+                        "tertiary-fixed-dim": "#d7c4a4",
+                        "secondary-fixed": "#faddcb",
+                        "surface-container-low": "#f0f5ee",
+                        "tertiary-container": "#d5c2a2",
+                        "surface-container-high": "#e5e9e3",
+                        "inverse-on-surface": "#eef2ec",
+                        "surface": "#f6fbf4",
+                        "on-background": "#181d19",
+                        "secondary-fixed-dim": "#dcc1b0",
+                        "surface-variant": "#dfe4dd",
+                        "on-secondary-container": "#756052",
+                        "on-primary-container": "#455548",
+                        "surface-container": "#ebefe9",
+                        "on-surface": "#181d19",
+                        "outline-variant": "#c3c8c1",
+                        "surface-tint": "#526254"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "edge-margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "section-gap": "120px",
+                        "stack-md": "16px",
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "edge-margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "headline-md": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "label-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "32px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "display-lg": ["72px", { "lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .neomorphic-card {
+            box-shadow: -8px -8px 20px #FFFFFF, 8px 8px 20px #E8E4D9;
+            border: 1px solid rgba(82, 98, 84, 0.1);
+            transition: all 0.4s ease;
+        }
+        .neomorphic-card:hover {
+            box-shadow: -12px -12px 30px #FFFFFF, 12px 12px 30px #E8E4D9;
+            border: 1px solid rgba(82, 98, 84, 0.2);
+            transform: translateY(-4px);
+        }
+        .glass-drawer {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(82, 98, 84, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-2xl border-b border-white/10 dark:border-outline-variant/10 shadow-[0_4px_30px_rgba(0,0,0,0.05)] transition-all duration-300">
+<div class="flex justify-between items-center w-full px-edge-margin-mobile md:px-edge-margin-desktop py-6 max-w-container-max mx-auto">
+<!-- Navigation Links (Left on Desktop, Hidden on Mobile) -->
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:opacity-80" href="#">Collections</a>
+<a class="text-primary dark:text-primary-fixed-dim font-semibold border-b border-primary dark:border-primary-fixed-dim pb-1 font-label-md text-label-md hover:opacity-80 scale-95 transition-transform duration-200 cursor-pointer" href="#">Bespoke</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:opacity-80" href="#">Heritage</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:opacity-80" href="#">Studio</a>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden flex items-center">
+<button class="text-primary hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</div>
+<!-- Brand Logo -->
+<div class="absolute left-1/2 -translate-x-1/2">
+<a class="font-headline-md text-headline-md tracking-widest text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity duration-300" href="#">AUREVIA.studio</a>
+</div>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-stack-md">
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">shopping_bag</span>
+</button>
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 24px;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-grow pt-[120px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto w-full">
+<!-- Page Header -->
+<header class="mb-section-gap text-center max-w-2xl mx-auto mt-stack-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-stack-md text-glow">Bespoke</h1>
+<p class="font-body-lg text-body-lg text-secondary">Curated selections of fine jewelry, designed with ethereal luminance and organic tactility. Discover pieces that resonate with quiet prestige.</p>
+</header>
+<!-- Gallery Controls -->
+<div class="flex flex-col md:flex-row justify-between items-center mb-stack-lg border-b border-surface-variant pb-stack-sm">
+<div class="flex gap-stack-md mb-stack-sm md:mb-0 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md whitespace-nowrap">All Collections</button>
+<button class="px-4 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors whitespace-nowrap">Ethereal Sage</button>
+<button class="px-4 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors whitespace-nowrap">Rose Gold Heritage</button>
+<button class="px-4 py-2 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors whitespace-nowrap">Luminous Ivory</button>
+</div>
+<div class="flex items-center gap-stack-sm w-full md:w-auto justify-end">
+<span class="font-label-md text-label-md text-on-surface-variant">Sort by:</span>
+<select class="bg-transparent border-none text-primary font-label-md text-label-md focus:ring-0 cursor-pointer p-0 pr-6">
+<option>Latest Additions</option>
+<option>Price: High to Low</option>
+<option>Price: Low to High</option>
+</select>
+</div>
+</div>
+<!-- Asymmetric Bento Grid Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px] md:auto-rows-[400px]">
+<!-- Hero Item (Spans 8 cols) -->
+<div class="md:col-span-8 row-span-1 md:row-span-2 relative group neomorphic-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col cursor-pointer">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-block px-3 py-1 bg-primary/20 backdrop-blur-md text-primary font-label-md text-label-md tracking-widest rounded-full uppercase border border-primary/10">Limited Edition</span>
+</div>
+<div class="flex-grow relative overflow-hidden">
+<img alt="Ethereal Sage Necklace" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A highly detailed close-up of a luxurious rose gold necklace with a large, teardrop-shaped sage green gemstone pendant. The jewelry is resting softly on a textured, ivory-colored fabric. The lighting is bright, ethereal, and high-key, creating a luminous glow around the piece. The overall aesthetic is feminine, high-end neomorphic luxury with soft shadows and precise metallic highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-4uguq6E2LrZWwWMA5jFyY0MaAohA1lS2J-88X3lk59z-jq8rQ29GF6X3gJcc1VEcEguVVRqTMlldwXIZyxIDMzKAU6ByFwG4RKWwupQ7VVk24VuIPDmJegB0vH2YdxLGhJGO1bG6KxteATTBDV84S2OXQOi_BU7SLkX-NhvoYXFiZwMvcILDb0W7C0d8UrKoPW1IepuCvciqbcW-6MRG0gg__g-LfJ8YyeP4dtVUa2u4R18EpbHoAK0KDEw5yml8JvRp6FvhZr-n"/>
+</div>
+<div class="p-stack-md bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/90 to-transparent absolute bottom-0 w-full">
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label-md text-label-md text-secondary mb-1">Ethereal Sage</p>
+<h3 class="font-headline-md text-headline-md text-primary">The Verdant Teardrop</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant">$4,200</p>
+</div>
+</div>
+</div>
+<!-- Standard Item 1 -->
+<div class="md:col-span-4 relative group neomorphic-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col cursor-pointer">
+<div class="flex-grow relative overflow-hidden">
+<img alt="Rose Gold Ring" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate, bespoke rose gold ring featuring a cluster of small diamonds and a central pale pink gemstone. It is positioned elegantly on a smooth, slightly reflective white marble surface. The lighting is soft and diffused, emphasizing the 'Ethereal Luminance' style with subtle pastel tones and precise craftsmanship. The background is minimal and bright." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0R-OVGA3B22t4A3SnrqMguiyO-BpEnY1SsyFcZR_o_wl7JXQxOWp5rM2llI-nn_guLyCipZlIePml22raggNuXGHxJxh_NU9VoWjm2oUjdlFyYtnfCD7MzgUyl4LkzuxYX1aAKpaResnMTdxOvvmiIJZ4ZOP31gl8CYbIiD9i7OnmtLOofe-r7jbwxxaFuysvOCndwMZRMO-b4APqc8_VQ1dAswwuA9-jIvpr-64uD7umfpim48ooMwaZ_g5PXP8FwOP4Op_fKaHq"/>
+</div>
+<div class="p-stack-md bg-surface-container-lowest z-10">
+<p class="font-label-md text-label-md text-secondary mb-1">Rose Gold Heritage</p>
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary text-[24px]">Blush Cluster Ring</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$1,850</p>
+</div>
+</div>
+</div>
+<!-- Standard Item 2 -->
+<div class="md:col-span-4 relative group neomorphic-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col cursor-pointer">
+<div class="flex-grow relative overflow-hidden">
+<img alt="Minimalist Earrings" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A pair of minimalist, sculptural earrings crafted from brushed gold and translucent white enamel. They are floating elegantly against a soft, creamy off-white background with a subtle gradient. The lighting creates a neomorphic effect, with soft drop shadows that give the jewelry a tangible, physical presence. The mood is serene, modern, and boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA80bDs0KUpDpLiYlRnT_1-ZOpXoduDPOazf7agZrG6T27z2uYkYJ2awAhafzqVewtM2t2fpPOmGRMtKPYhdN4qGRnGo0mssh4yIvthMexeeZvAPTPHOiElXRoUaPDHBnomzSvlu6JYE1WdUbx-gXxPp_3bFmn2kksWpRIGSUh4rERMuiLqfZc9MMUR0IkJvghGvV7CNGG3CP5uxpLP1YZFNfu3SaVYKv-sA1HoegGgFaDqqsDhYDSf8ddAKM4tPtXbA2Nxelh0wLpj"/>
+</div>
+<div class="p-stack-md bg-surface-container-lowest z-10">
+<p class="font-label-md text-label-md text-secondary mb-1">Luminous Ivory</p>
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary text-[24px]">Sculpted Hoops</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">$950</p>
+</div>
+</div>
+</div>
+<!-- Wide Item (Spans 8 cols) -->
+<div class="md:col-span-8 relative group neomorphic-card bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col md:flex-row cursor-pointer">
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-primary hover:bg-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 20px;">favorite</span>
+</button>
+</div>
+<div class="w-full md:w-1/2 relative overflow-hidden min-h-[300px] md:min-h-full">
+<img alt="Bespoke Bracelet" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A luxurious flat lay featuring a delicate rose gold bracelet intertwined with a string of small, luminous pearls. The items rest on a softly illuminated, warm ivory surface that exhibits gentle neomorphic extrusion effects. The light is diffused, creating soft, ethereal shadows that enhance the boutique, high-end feminine aesthetic of the scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKwk_w0HcRpGEFacptjven2zudgCkgesUnzHV2mfF29vuVw66Z0YV3hxllV7P7QnWe7VqHhm4kydgk944zeJ9Ueo5oZoe_TYggEQtQqeQa02Pa2AUy58eO1H4c_f9pJ37Yya5OJGt1uudrRHMcPrB2i9fkRj2rCUCQWF35G2X5o596Ezz6wIJjrSIspRHDoy5csOF4Jg8ftjya6vgTGL0wkYbo3RR5gwFOJTICWkK67HzuBvyQ7q6V3CxNmhZBDLXKMWzONchW3JTv"/>
+</div>
+<div class="w-full md:w-1/2 p-stack-lg flex flex-col justify-center bg-surface-container-lowest">
+<p class="font-label-md text-label-md text-secondary mb-2 tracking-widest uppercase">Rose Gold Heritage</p>
+<h3 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-stack-md">The Pearl Interlace</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg line-clamp-3">A masterpiece of tension and grace. This bespoke piece interweaves our signature heritage rose gold with hand-selected freshwater pearls, creating a piece that feels both historically grounded and entirely modern.</p>
+<div class="flex items-center gap-stack-md mt-auto">
+<span class="font-headline-md text-headline-md text-primary">$2,400</span>
+<button class="ml-auto px-6 py-3 bg-gradient-to-b from-secondary-fixed to-secondary text-on-secondary font-label-md text-label-md rounded-full shadow-[inset_0_2px_4px_rgba(255,255,255,0.3)] hover:opacity-90 transition-opacity">Discover</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Loading More Indicator -->
+<div class="mt-section-gap flex justify-center">
+<button class="group flex items-center gap-2 text-primary font-label-md text-label-md hover:text-secondary transition-colors">
+                Explore More Pieces
+                <span class="material-symbols-outlined transition-transform group-hover:translate-y-1">arrow_downward</span>
+</button>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-section-gap bg-surface-container-low dark:bg-surface-container-lowest border-t border-white/20 dark:border-outline-variant/20 shadow-none">
+<div class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop flex flex-col md:flex-row justify-between items-start gap-stack-lg">
+<!-- Brand & Copyright -->
+<div class="flex flex-col gap-stack-sm">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-widest">AUREVIA.studio</span>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim mt-2">© 2024 AUREVIA.studio. All rights reserved.</p>
+</div>
+<!-- Footer Links -->
+<div class="flex flex-col md:flex-row gap-stack-lg md:gap-gutter">
+<div class="flex flex-col gap-stack-sm">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Shipping &amp; Returns</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Simple JS to hide scrollbar for filters -->
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</body></html>

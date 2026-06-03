@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUREVIA.studio - Signature Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#52452c",
+                      "secondary": "#6f5a4c",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#5d4f36",
+                      "tertiary-fixed": "#f4e0be",
+                      "primary-fixed-dim": "#b9cbba",
+                      "inverse-surface": "#2d322e",
+                      "primary-container": "#b7c9b8",
+                      "background": "#f6fbf4",
+                      "inverse-primary": "#b9cbba",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed": "#d5e7d6",
+                      "on-secondary-fixed": "#27180e",
+                      "tertiary": "#6b5c42",
+                      "on-primary-fixed-variant": "#3b4b3e",
+                      "outline": "#737872",
+                      "on-secondary-fixed-variant": "#564336",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#faddcb",
+                      "on-primary-fixed": "#101f14",
+                      "surface-container-highest": "#dfe4dd",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#241a06",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#d7dbd5",
+                      "surface-bright": "#f6fbf4",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "primary": "#526254",
+                      "on-surface-variant": "#434843",
+                      "tertiary-fixed-dim": "#d7c4a4",
+                      "secondary-fixed": "#faddcb",
+                      "surface-container-low": "#f0f5ee",
+                      "tertiary-container": "#d5c2a2",
+                      "surface-container-high": "#e5e9e3",
+                      "inverse-on-surface": "#eef2ec",
+                      "surface": "#f6fbf4",
+                      "on-background": "#181d19",
+                      "secondary-fixed-dim": "#dcc1b0",
+                      "surface-variant": "#dfe4dd",
+                      "on-secondary-container": "#756052",
+                      "on-primary-container": "#455548",
+                      "surface-container": "#ebefe9",
+                      "on-surface": "#181d19",
+                      "outline-variant": "#c3c8c1",
+                      "surface-tint": "#526254"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "edge-margin-desktop": "64px",
+                      "stack-lg": "32px",
+                      "stack-sm": "8px",
+                      "section-gap": "120px",
+                      "stack-md": "16px",
+                      "gutter": "32px",
+                      "container-max": "1280px",
+                      "edge-margin-mobile": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Bodoni Moda"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Bodoni Moda"
+                      ],
+                      "headline-md": [
+                              "Bodoni Moda"
+                      ],
+                      "display-lg": [
+                              "Bodoni Moda"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "84px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        
+        .neomorphic-lift {
+            box-shadow: -8px -8px 20px #FFFFFF, 8px 8px 20px #E8E4D9;
+        }
+        
+        .neomorphic-inset {
+            box-shadow: inset -4px -4px 10px #FFFFFF, inset 4px 4px 10px #E8E4D9;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(82, 98, 84, 0.1);
+        }
+
+        .rose-gold-gradient {
+            background: linear-gradient(180deg, #dcc1b0 0%, #faddcb 100%);
+        }
+        
+        .btn-glow {
+            box-shadow: inset 0 2px 4px rgba(255,255,255,0.6), 0 4px 15px rgba(220, 193, 176, 0.4);
+        }
+        
+        .image-zoom-hover:hover img {
+            transform: scale(1.05);
+        }
+        
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased font-body-md text-body-md overflow-x-hidden selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-2xl border-b border-white/10 dark:border-outline-variant/10 shadow-[0_4px_30px_rgba(0,0,0,0.05)]">
+<div class="flex justify-between items-center w-full px-edge-margin-mobile md:px-edge-margin-desktop py-6 max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="font-headline-md text-headline-md tracking-widest text-primary dark:text-primary-fixed-dim hover:opacity-80 transition-opacity duration-300" href="#">
+                AUREVIA.studio
+            </a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:scale-95" href="#">Collections</a>
+<a class="text-primary dark:text-primary-fixed-dim font-semibold border-b border-primary dark:border-primary-fixed-dim pb-1 font-label-md text-label-md cursor-pointer" href="#">Bespoke</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:scale-95" href="#">Heritage</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-all duration-300 font-label-md text-label-md hover:scale-95" href="#">Studio</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-6 text-primary dark:text-primary-fixed-dim">
+<button class="hover:opacity-80 transition-opacity duration-300 hover:scale-95 transform transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="hover:opacity-80 transition-opacity duration-300 hover:scale-95 transform transition-transform duration-200 hidden md:block">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+<button class="md:hidden hover:opacity-80 transition-opacity duration-300 hover:scale-95 transform transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="pt-[140px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter min-h-[716px] items-center relative">
+<!-- Abstract decorative element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-secondary-container/20 rounded-full blur-3xl -z-10 pointer-events-none mix-blend-multiply"></div>
+<!-- Left: Product Image Area (Spans 7 columns) -->
+<div class="lg:col-span-7 relative flex justify-center items-center h-full reveal-up">
+<div class="relative w-full max-w-[600px] aspect-[4/5] rounded-[32px] neomorphic-lift overflow-hidden group image-zoom-hover border border-primary/10">
+<img alt="Signature Necklace" class="w-full h-full object-cover transition-transform duration-1000 ease-out" data-alt="A macro, ultra-high-resolution photograph of a delicate luxury necklace featuring a stunning, perfectly cut teardrop rose-quartz pendant surrounded by tiny diamonds. The jewelry rests gracefully on a pristine, sculpted ivory surface that soft light spills across, creating smooth, neomorphic shadows. The lighting is ethereal and luminous, emphasizing the metallic gleam of the rose gold chain. The background is a soft, blurred beige to keep absolute focus on the craftsmanship of the piece. The overall mood is serene, feminine, and undeniably prestigious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtJ4HggRWB5O_DXveZ3vTZdhT0bcfU7TvF8rFVBUUzJEkg4n38law5PeZ78vNg6DwarExZmY8YYg1WFF8G5eEeeryagp4cjRm_yF9FCj5f4r_83BxeotF0g3c5wo7R-QgF3CUzqykZIfDkt41IM9PD67NPOH-dJDQ7JwPDQkHFuN1BNeZjN3LsuhXUi9MLNxPoEQeKoO84HzJstzaze73WcDiNOeRhlZ6u5LX0cmeAYBb8hK-3WIIGc92iHl35oQEIqMw9i26pnN8K"/>
+<!-- Glassmorphic Tag -->
+<div class="absolute top-8 left-8 glass-panel px-4 py-2 rounded-full backdrop-blur-md bg-white/40">
+<span class="font-label-md text-label-md text-primary tracking-[0.15em] uppercase text-xs">Bespoke Release</span>
+</div>
+</div>
+<!-- Floating Thumbnails -->
+<div class="absolute -right-8 bottom-16 flex flex-col gap-4 hidden xl:flex">
+<div class="w-20 h-24 rounded-xl neomorphic-lift border border-primary/5 overflow-hidden cursor-pointer opacity-100 hover:scale-105 transition-transform">
+<img class="w-full h-full object-cover" data-alt="Thumbnail of luxury necklace on pristine ivory background with soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfesDzTh-oK1y3Ph-k0z0rDTpGX6H0JgqK3m1QhYMGky5aOzG22s1PZzBTVctQ5cvAxUhxgAiXIiXvojAOSPtaMPnQTygEPBueJ0NN3cigqA_eNM5H38Xw5wNeRu58qTawZ-eZkuImeUAP4YuT2ZU90RHu8Rn-V0Mxq1rG-Wj3yQ0lK37MeJLgQJqFh4CiIY5VBKWW_hYQ39czhXCVKQ5EXRMbMMZ5cysEEkWl11mXxZGZ6Vsm7ZRrMUNWlR707HR50-VcbNse5b7L"/>
+</div>
+<div class="w-20 h-24 rounded-xl neomorphic-lift border border-primary/5 overflow-hidden cursor-pointer opacity-60 hover:opacity-100 transition-all">
+<img class="w-full h-full object-cover" data-alt="Alternate angle thumbnail of luxury necklace showing clasp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgo4z1JFhDzMRB5NZANTWOSGe8zYn2WIOeQIO-xWhkQldSWkLTdSPXGKqdSG7C96vxwBsEQcSw4g9jI7Nheqjoojeq-p9WEOz9oCnnERtTvvMiznQFLEAUxeyjvEh-b1sOrcobfM7VpBYfaQT32fdEcqfxpjRgeYT-arRQCmPscozkKG5R9heFYwNY3G4Pjf8zbQLyGf1Tsx--JXkJhrgaXKQxSu3MvpxO34k6upyl7utjRvW0rm2XfS9CEpzHK-Mo0lb7eg-hEQ4j"/>
+</div>
+</div>
+</div>
+<!-- Right: Product Details (Spans 5 columns) -->
+<div class="lg:col-span-5 flex flex-col justify-center pl-0 lg:pl-12 pt-12 lg:pt-0 reveal-up" style="transition-delay: 200ms;">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 mb-6 text-on-surface-variant/60 font-label-md text-xs tracking-wider">
+<a class="hover:text-primary transition-colors" href="#">Collections</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Bespoke</a>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-background mb-4">L'Éclat Rose</h1>
+<p class="font-headline-md text-headline-md text-secondary mb-8">$4,250</p>
+<!-- Glassmorphic Description Panel -->
+<div class="glass-panel rounded-2xl p-6 mb-10 neomorphic-lift">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        An ethereal expression of fluid grace. The L'Éclat Rose signature pendant centers a flawless 2.5-carat morganite, suspended effortlessly in 18k responsibly sourced rose gold. Designed to capture and refract light with every movement.
+                    </p>
+<div class="grid grid-cols-2 gap-4 border-t border-primary/10 pt-4">
+<div>
+<span class="block font-label-md text-xs text-on-surface-variant/70 mb-1">Material</span>
+<span class="font-body-md text-on-background">18k Rose Gold</span>
+</div>
+<div>
+<span class="block font-label-md text-xs text-on-surface-variant/70 mb-1">Gemstone</span>
+<span class="font-body-md text-on-background">Morganite, VS Diamonds</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4">
+<button class="w-full py-5 rounded-full rose-gold-gradient btn-glow text-on-secondary-fixed font-label-md text-label-md tracking-widest hover:scale-[1.02] transition-transform duration-300 flex items-center justify-center gap-3">
+                        ADD TO BAG
+                        <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</button>
+<button class="w-full py-5 rounded-full neomorphic-inset text-primary font-label-md text-label-md tracking-widest hover:bg-surface-container-low transition-colors duration-300">
+                        BOOK A BOUTIQUE APPOINTMENT
+                    </button>
+</div>
+<!-- Accreditations -->
+<div class="mt-8 flex items-center gap-6 justify-center lg:justify-start text-on-surface-variant/50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">workspace_premium</span>
+<span class="font-label-md text-[10px] tracking-wider uppercase">Lifetime Warranty</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span class="font-label-md text-[10px] tracking-wider uppercase">Secure Global Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-low dark:bg-surface-container-lowest border-t border-white/20 dark:border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop flex flex-col md:flex-row justify-between items-start gap-stack-lg fade-in-on-scroll">
+<div class="flex flex-col gap-4">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">AUREVIA.studio</span>
+<p class="text-secondary dark:text-secondary-fixed-dim font-body-md text-body-md mt-2">© 2024 AUREVIA.studio. All rights reserved.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-16 w-full md:w-auto">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-label-md text-label-md hover:text-primary duration-300" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-label-md text-label-md hover:text-primary duration-300" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-label-md text-label-md hover:text-primary duration-300" href="#">Shipping &amp; Returns</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors font-label-md text-label-md hover:text-primary duration-300" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple reveal animation observer
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal-up');
+            
+            const revealOnScroll = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        revealOnScroll.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+            
+            // Trigger immediately for above-fold elements
+            setTimeout(() => {
+                reveals.forEach(reveal => {
+                    const rect = reveal.getBoundingClientRect();
+                    if(rect.top < window.innerHeight) {
+                        reveal.classList.add('active');
+                    }
+                });
+            }, 100);
+        });
+    </script>
+</body></html>

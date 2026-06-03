@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AUREVIA.studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#52452c",
+                      "secondary": "#6f5a4c",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#5d4f36",
+                      "tertiary-fixed": "#f4e0be",
+                      "primary-fixed-dim": "#b9cbba",
+                      "inverse-surface": "#2d322e",
+                      "primary-container": "#b7c9b8",
+                      "background": "#f6fbf4",
+                      "inverse-primary": "#b9cbba",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed": "#d5e7d6",
+                      "on-secondary-fixed": "#27180e",
+                      "tertiary": "#6b5c42",
+                      "on-primary-fixed-variant": "#3b4b3e",
+                      "outline": "#737872",
+                      "on-secondary-fixed-variant": "#564336",
+                      "error-container": "#ffdad6",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#faddcb",
+                      "on-primary-fixed": "#101f14",
+                      "surface-container-highest": "#dfe4dd",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#241a06",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#d7dbd5",
+                      "surface-bright": "#f6fbf4",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "primary": "#526254",
+                      "on-surface-variant": "#434843",
+                      "tertiary-fixed-dim": "#d7c4a4",
+                      "secondary-fixed": "#faddcb",
+                      "surface-container-low": "#f0f5ee",
+                      "tertiary-container": "#d5c2a2",
+                      "surface-container-high": "#e5e9e3",
+                      "inverse-on-surface": "#eef2ec",
+                      "surface": "#f6fbf4",
+                      "on-background": "#181d19",
+                      "secondary-fixed-dim": "#dcc1b0",
+                      "surface-variant": "#dfe4dd",
+                      "on-secondary-container": "#756052",
+                      "on-primary-container": "#455548",
+                      "surface-container": "#ebefe9",
+                      "on-surface": "#181d19",
+                      "outline-variant": "#c3c8c1",
+                      "surface-tint": "#526254"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "edge-margin-desktop": "64px",
+                      "stack-lg": "32px",
+                      "stack-sm": "8px",
+                      "section-gap": "120px",
+                      "stack-md": "16px",
+                      "gutter": "32px",
+                      "container-max": "1280px",
+                      "edge-margin-mobile": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Bodoni Moda"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Bodoni Moda"
+                      ],
+                      "headline-md": [
+                              "Bodoni Moda"
+                      ],
+                      "display-lg": [
+                              "Bodoni Moda"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "84px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+          .glass-panel {
+            @apply bg-surface-container-lowest/80 backdrop-blur-2xl border border-white/40;
+          }
+          .neomorphic-card {
+            @apply bg-surface-container-lowest shadow-[-15px_-15px_35px_rgba(255,255,255,0.9),15px_15px_35px_rgba(183,201,184,0.4)] rounded-[2rem] overflow-hidden transition-all duration-500 border border-white/50;
+          }
+          .neomorphic-card:hover {
+             @apply shadow-[-20px_-20px_45px_rgba(255,255,255,1),20px_20px_45px_rgba(183,201,184,0.5)] border-white -translate-y-2;
+          }
+          .rose-gold-gradient {
+            @apply bg-gradient-to-br from-[#faddcb] to-[#dcc1b0];
+          }
+          .rose-gold-text {
+            @apply text-transparent bg-clip-text bg-gradient-to-r from-[#faddcb] to-[#dcc1b0];
+          }
+          .organic-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            animation: morph 8s ease-in-out infinite alternate;
+          }
+          @keyframes morph {
+            0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+          }
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-background font-body-md text-body-md antialiased overflow-x-hidden min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-3xl transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-edge-margin-mobile md:px-edge-margin-desktop py-6 max-w-container-max mx-auto">
+<!-- Mobile Menu Button (Hidden on Desktop) -->
+<button class="md:hidden text-primary hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<!-- Brand Logo -->
+<a class="font-headline-md text-[28px] tracking-[0.2em] text-primary" href="index.html">AUREVIA<span class="text-secondary font-body-md text-[14px] tracking-normal italic ml-1">.studio</span></a>
+<!-- Navigation Links (Hidden on Mobile) -->
+<nav class="hidden md:flex gap-10 items-center font-label-md text-[13px] tracking-widest">
+<a class="text-primary font-semibold border-b border-primary pb-1 active-nav" href="index.html">Collections</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Bespoke</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Heritage</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">Studio</a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex gap-6 items-center">
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 hover:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<button class="text-primary hover:opacity-80 transition-opacity duration-300 hover:scale-95 transition-transform duration-200 hidden md:block">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-32 pb-section-gap">
+<!-- Hero Spotlight Section -->
+<section class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop min-h-[85vh] flex items-center relative mt-12 mb-24">
+<!-- Decorative Background Element -->
+<div class="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary-container/30 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
+<div class="absolute bottom-0 right-1/4 w-[800px] h-[800px] bg-primary-container/40 rounded-full blur-[150px] -z-10 pointer-events-none"></div>
+<div class="flex flex-col md:flex-row items-center w-full relative z-10">
+<div class="w-full md:w-5/12 z-20 md:pr-8 text-center md:text-left relative top-12 md:top-0">
+<div class="glass-panel p-8 md:p-12 rounded-[2rem] shadow-[-10px_-10px_30px_rgba(255,255,255,0.8),15px_15px_40px_rgba(183,201,184,0.4)] md:-mr-16 relative">
+<span class="inline-block px-5 py-2 rounded-full bg-surface-container-lowest text-primary font-label-md text-xs tracking-[0.2em] shadow-[inset_2px_2px_5px_rgba(183,201,184,0.2),inset_-2px_-2px_5px_rgba(255,255,255,1),4px_4px_10px_rgba(183,201,184,0.3)] mb-8">THE LUMIÈRE COLLECTION</span>
+<h1 class="font-display-lg text-[56px] md:text-[80px] leading-[1.1] text-on-background mb-6">
+                Elegance, <br/> <i class="text-secondary font-light">Captured</i> <br/> in Light.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto md:mx-0 mb-10 leading-relaxed">
+                Discover our new signature series. Crafted with ethereal luminance and meticulous precision, designed for the modern aesthetic.
+            </p>
+<div class="flex justify-center md:justify-start">
+<button class="rose-gold-gradient text-on-secondary-fixed font-label-md text-[13px] tracking-widest px-10 py-5 rounded-full shadow-[inset_1px_1px_2px_rgba(255,255,255,0.8),inset_-1px_-1px_2px_rgba(0,0,0,0.05),8px_8px_20px_rgba(250,221,203,0.6),-4px_-4px_15px_rgba(255,255,255,0.8)] hover:shadow-[inset_2px_2px_4px_rgba(255,255,255,0.9),inset_-2px_-2px_4px_rgba(0,0,0,0.1),12px_12px_25px_rgba(250,221,203,0.7),-6px_-6px_20px_rgba(255,255,255,0.9)] transition-all duration-500 hover:-translate-y-1 flex items-center gap-3">
+                    EXPLORE COLLECTION" onclick="window.location.href='collections.html'
+                    <span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+<div class="w-full md:w-8/12 relative z-10 mt-16 md:mt-0">
+<div class="relative w-full aspect-square md:aspect-[4/3] organic-shape overflow-hidden shadow-[-20px_-20px_60px_rgba(255,255,255,0.8),20px_20px_60px_rgba(183,201,184,0.5)] border-8 border-surface-container-lowest">
+<img alt="A high-end luxury necklace resting on a soft, undulating silk fabric. The lighting is bright, ethereal, and neomorphic, with soft diffused shadows and a warm rose-gold tint. The overall aesthetic is minimalist, serene, and gallery-like." class="w-full h-full object-cover object-center transform hover:scale-110 transition-transform duration-[20s] ease-out" data-alt="A high-end luxury necklace resting on a soft, undulating silk fabric. The lighting is bright, ethereal, and neomorphic, with soft diffused shadows and a warm rose-gold tint. The overall aesthetic is minimalist, serene, and gallery-like." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs8WEMrawITtNZAK-PQhRq6fuieoHMnAiErhXSrqt56JQzHGbhUuTAHr4qU4sKRArYw0-jp1-UecKGL_Fo5oSM51UDkxE9S_mTIxNO1rhi0XiwRkCbG2L_zqCegIeBSVYbjOOcxWE5VeeSYwSVyGVTi213oeK2gVRiIh8NX2yK-iBjJmoaabdr42dHUXxp7WcbdmUP-adhadfV40nAYLPqct7SucYnspSst193ZYIAagXpy0tgEFrmy-quVUXSxh3Ge5jstcdBqh4j"/>
+<!-- Glassmorphic Overlay -->
+<div class="absolute bottom-12 right-12 max-w-xs p-6 bg-surface-container-lowest/60 backdrop-blur-2xl rounded-2xl border border-white/60 shadow-xl opacity-0 md:opacity-100 hover:opacity-100 transition-opacity duration-500">
+<h3 class="font-headline-md text-2xl text-on-background mb-1">Aura Pendant</h3>
+<p class="font-body-md text-sm text-secondary">Rose Gold &amp; Morganite</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Section (Bento Grid) -->
+<section class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop py-section-gap">
+<div class="mb-24 flex flex-col md:flex-row justify-between items-end gap-8 border-b border-primary-container/30 pb-8">
+<h2 class="font-headline-lg text-[48px] md:text-[64px] text-on-background leading-tight">Curated <br/><i class="text-secondary">Masterpieces</i></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Select works demonstrating our commitment to tactile soft-minimalism and high-end craftsmanship.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16">
+<!-- Large Item -->
+<div class="md:col-span-7 neomorphic-card group relative h-[600px]">
+<img alt="A minimalist display of a bespoke rose gold ring with a single clear diamond. The background is a soft, ivory cream color. The lighting is soft and diffused, creating a neomorphic drop shadow effect that lifts the ring from the surface." class="w-full h-full object-cover object-center absolute inset-0 z-0 opacity-90 group-hover:scale-105 transition-transform duration-[10s]" data-alt="A minimalist display of a bespoke rose gold ring with a single clear diamond. The background is a soft, ivory cream color. The lighting is soft and diffused, creating a neomorphic drop shadow effect that lifts the ring from the surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCmWSTYcBkswzVuUvx1nAVg1Cx5uwl4y7FMCJSWNmBYxXrMmv2dz8v464wnOUj-INR2xYJ5Ew97LAoV-dPuoXR_FsQ646ZYlJdmMF_Ltmc4WJkcEADl5wwkNZPSThCFdlfyEAX_qlD7KKp22FEtFbjKkmLKPZgcD4uiWSWjCb6muZwqCneoB3YV5NHDIdBjmQvijVztLrSqyqA4GLck8OYHFMhpPsUeC98jRDUIj_aRcTOC4FueTgB9cBB4MsrlePeqFM2rbIfVSwK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent z-10"></div>
+<div class="absolute bottom-0 left-0 p-12 z-20 w-full flex justify-between items-end">
+<div>
+<span class="inline-block px-4 py-1.5 mb-4 rounded-full bg-secondary-container/50 text-secondary font-label-md text-xs tracking-widest backdrop-blur-md border border-white/50">BESPOKE</span>
+<h3 class="font-headline-md text-4xl text-on-background">The Eternity Band</h3>
+</div>
+<button onclick="window.location.href='detail.html'" class="w-16 h-16 rounded-full bg-surface-container-lowest shadow-[inset_2px_2px_5px_rgba(255,255,255,1),inset_-2px_-2px_5px_rgba(183,201,184,0.2),5px_5px_15px_rgba(183,201,184,0.4),-5px_-5px_15px_rgba(255,255,255,0.9)] flex items-center justify-center text-primary hover:text-secondary hover:scale-110 transition-all duration-300">
+<span class="material-symbols-outlined font-light text-2xl" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Small Item 1 -->
+<div onclick="window.location.href='detail.html'" class="md:col-span-5 neomorphic-card group relative h-[600px] md:mt-24 cursor-pointer">
+<div class="h-[65%] relative overflow-hidden bg-primary-container/10">
+<img alt="A pair of elegant pearl drop earrings hanging delicately against a soft, light green glassmorphic background. The aesthetic is high-end, clean, and ethereal with soft neomorphic shadows." class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-[10s]" data-alt="A pair of elegant pearl drop earrings hanging delicately against a soft, light green glassmorphic background. The aesthetic is high-end, clean, and ethereal with soft neomorphic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1RDC1Sx4W-FxQQX5-n9YEQUuyfWTzOSB9VRDJTqKwVUmDza37xpRT7-_o6F1siQqDyItANXFl_gB_yCVy_oSFBg1qlWiU9lLP02dc8zx6uHEr80HdqZo-jhUFM3xYaXI8V3Bn4rtvG4Nvfp1cOYVcFr7w4zJtTAmfgC9WigZ6f-B_v2nJdqvoGv_olFn7vARmckDOhqxdLtwW1fY7BrS5EHS9PKfo4n15sEUHO2vHtoDkvACyhX5RjRKP-enKFBRjVryFFiqMmGvi"/>
+</div>
+<div class="p-10 h-[35%] flex flex-col justify-between bg-surface-container-lowest relative z-10 border-t border-white/50">
+<div>
+<h4 class="font-headline-md text-3xl text-on-background mb-2">Lumina Drops</h4>
+<p class="font-body-md text-secondary">Freshwater Pearl &amp; Gold</p>
+</div>
+<div class="flex justify-between items-center mt-4">
+<span class="font-body-lg text-xl text-primary">$450</span>
+<button class="w-12 h-12 rounded-full shadow-[inset_1px_1px_3px_rgba(255,255,255,1),inset_-1px_-1px_3px_rgba(183,201,184,0.2),4px_4px_10px_rgba(183,201,184,0.3),-4px_-4px_10px_rgba(255,255,255,0.8)] flex items-center justify-center text-primary hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">favorite_border</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Item 2 -->
+<div onclick="window.location.href='detail.html'" class="md:col-span-5 neomorphic-card group relative h-[550px] md:-mt-16 cursor-pointer">
+<div class="h-[55%] relative overflow-hidden bg-surface flex items-center justify-center p-12">
+<img alt="A delicate, thin gold bracelet displayed on a pristine white architectural podium. The lighting creates soft, elongated shadows, emphasizing the minimalist and luxury neomorphic style of the brand." class="max-h-full object-contain group-hover:-translate-y-4 transition-transform duration-700 drop-shadow-2xl" data-alt="A delicate, thin gold bracelet displayed on a pristine white architectural podium. The lighting creates soft, elongated shadows, emphasizing the minimalist and luxury neomorphic style of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT6dK_iAx53X8pB32LWRd5iKsv-mMPnMCM_VYQh1BY6TTWgxuQY4llTxHQ5-u1v_YO7_G6VhnSnE3EgtuCkAMrdzKRc1f1L_OtmBgckp2Y9kLkm5UburmDzvl85iFQv0Jdkj1iVWjwR0nYTOs6Qnkqy_Po96KNNiUyehb3TK08sLtTwRgvUljNcSOW2KjAAkEvYj_SvbGK_Q1Tr0b2SVxQ9jzxEoUdABxMstqzYp_vVWKfOk6SzAYsk3-6_-9JxQydLWmFegowPlhs"/>
+</div>
+<div class="p-10 h-[45%] flex flex-col justify-between bg-surface-container-lowest relative z-10 border-t border-white/50">
+<div>
+<h4 class="font-headline-md text-3xl text-on-background mb-2">Serene Chain</h4>
+<p class="font-body-md text-secondary">18k Solid Gold</p>
+</div>
+<div class="flex justify-between items-center mt-4">
+<span class="font-body-lg text-xl text-primary">$320</span>
+<button class="w-12 h-12 rounded-full shadow-[inset_1px_1px_3px_rgba(255,255,255,1),inset_-1px_-1px_3px_rgba(183,201,184,0.2),4px_4px_10px_rgba(183,201,184,0.3),-4px_-4px_10px_rgba(255,255,255,0.8)] flex items-center justify-center text-primary hover:text-secondary transition-colors duration-300">
+<span class="material-symbols-outlined font-light" style="font-variation-settings: 'FILL' 0;">favorite_border</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Item 3 -->
+<div onclick="window.location.href='detail.html'" class="md:col-span-7 neomorphic-card group relative h-[550px] overflow-hidden bg-primary-container/5 flex flex-col md:flex-row items-stretch cursor-pointer">
+<div class="p-10 md:p-14 flex-1 z-20 bg-surface-container-lowest/80 backdrop-blur-xl flex flex-col justify-center">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-primary/10 text-primary font-label-md text-xs tracking-widest backdrop-blur-md self-start border border-primary/20">STUDIO EXCLUSIVE</span>
+<h3 class="font-headline-md text-4xl text-on-background mb-6 leading-tight">The Art of <br/><i class="text-secondary">Soft Tactility</i></h3>
+<p class="font-body-md text-on-surface-variant mb-10 max-w-sm leading-relaxed">Experience jewelry that feels as organic as it looks. Discover the craftsmanship behind our signature neomorphic forms.</p>
+<a class="inline-flex items-center gap-3 font-label-md text-[13px] tracking-widest text-primary hover:text-secondary transition-colors group/link self-start" href="index.html">
+                             READ OUR STORY
+                             <span class="material-symbols-outlined font-light text-[20px] group-hover/link:translate-x-2 transition-transform" style="font-variation-settings: 'FILL' 0;">arrow_right_alt</span>
+</a>
+</div>
+<div class="flex-1 h-full w-full relative z-10">
+<img alt="A close-up abstract view of a jeweler's workbench. Soft, warm neomorphic lighting highlights the smooth curves of a rose gold piece being polished. The setting is minimal, focusing on the texture and luminance of the metal." class="w-full h-full object-cover object-center absolute inset-0 mix-blend-multiply opacity-90 group-hover:scale-105 transition-transform duration-[15s]" data-alt="A close-up abstract view of a jeweler's workbench. Soft, warm neomorphic lighting highlights the smooth curves of a rose gold piece being polished. The setting is minimal, focusing on the texture and luminance of the metal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoLM2KzC6w4QRCPcsa5oqwRJ4KhVyWxkj5MSQJCGIQqs3TJyM0AB-GUFV0KMKZ6omjy79CyvmH9xx3P-S-KOfJ8rTOddM5Mu66htExIn6KRHAbUIBavA7StiFqE1Qt4ctZ9_YSvI8WXwYXCPGIRv2shb9IAWFZYrpYDEkM0rdNQk3beECGcMT_VSfLIxOLS3RuURWwF5uJraZuhALa3QOPQgfUFUiykKLoWpdNsTZIaYnqMWOaOc6Ba3jmTMrXdIf_CuTSuNEngbDa"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest/80 to-transparent md:hidden"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface w-full pt-24 pb-12 border-t border-primary-container/20">
+<div class="max-w-container-max mx-auto px-edge-margin-mobile md:px-edge-margin-desktop flex flex-col md:flex-row justify-between items-start gap-16">
+<div class="flex flex-col gap-6 max-w-sm">
+<span class="font-headline-md text-3xl tracking-widest text-primary">AUREVIA<i class="text-secondary font-light text-xl">.studio</i></span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Ethereal Luminance in every piece. Crafted for the modern narrative, designed to be felt.</p>
+<div class="mt-8 text-outline font-body-md text-sm">
+                    © 2024 AUREVIA.studio. All rights reserved.
+                </div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12 w-full md:w-auto">
+<div class="flex flex-col gap-5">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2">EXPLORE</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Collections</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Bespoke</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Heritage</a>
+</div>
+<div class="flex flex-col gap-5">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2">SUPPORT</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Shipping &amp; Returns</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Contact Us</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Care Guide</a>
+</div>
+<div class="flex flex-col gap-5 col-span-2 md:col-span-1">
+<h5 class="font-label-md text-xs text-primary tracking-[0.2em] mb-2">LEGAL</h5>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle scroll effect for Nav Bar shadow
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-[0_10px_40px_rgba(183,201,184,0.15)]', 'bg-surface-container-lowest/90');
+                nav.classList.remove('bg-surface/80');
+            } else {
+                nav.classList.remove('shadow-[0_10px_40px_rgba(183,201,184,0.15)]', 'bg-surface-container-lowest/90');
+                nav.classList.add('bg-surface/80');
+            }
+        });
+    </script>
+</body></html>
