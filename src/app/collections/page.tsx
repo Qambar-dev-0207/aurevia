@@ -2,8 +2,11 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { motion, AnimatePresence } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const MotionLink = motion(Link);
 
 interface Product {
   id: string;
@@ -68,9 +71,14 @@ export default function Collections() {
     <>
       <Header />
 
-      <main className="flex-grow pt-[140px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto w-full">
+      <main className="flex-grow pt-[140px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto w-full overflow-hidden">
         {/* Page Header */}
-        <header className="mb-24 text-center max-w-2xl mx-auto mt-8">
+        <motion.header 
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="mb-24 text-center max-w-2xl mx-auto mt-8"
+        >
           <h1 className="font-display-lg text-display-lg text-primary mb-6 text-glow">
             Bespoke
           </h1>
@@ -79,21 +87,33 @@ export default function Collections() {
             and organic tactility. Discover pieces that resonate with quiet
             prestige.
           </p>
-        </header>
+        </motion.header>
 
         {/* Gallery Controls */}
-        <div className="flex flex-col md:flex-row justify-between items-center mb-12 border-b border-surface-variant pb-4">
-          <div className="flex gap-4 mb-4 md:mb-0 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar">
+        <motion.div 
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.2 }}
+          className="flex flex-col md:flex-row justify-between items-center mb-12 border-b border-surface-variant pb-4"
+        >
+          <div className="flex gap-4 mb-4 md:mb-0 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar relative">
             {filters.map((filter) => (
               <button
                 key={filter}
                 onClick={() => setSelectedFilter(filter)}
-                className={`px-6 py-2.5 rounded-full font-label-md text-xs tracking-wider whitespace-nowrap transition-all duration-300 ${
+                className={`relative px-6 py-2.5 rounded-full font-label-md text-xs tracking-wider whitespace-nowrap transition-all duration-300 focus:outline-none ${
                   selectedFilter === filter
-                    ? "bg-primary-container text-on-primary-container shadow-sm"
+                    ? "text-on-primary-container z-10"
                     : "bg-surface-container hover:bg-surface-container-high text-on-surface"
                 }`}
               >
+                {selectedFilter === filter && (
+                  <motion.div
+                    layoutId="activeFilter"
+                    className="absolute inset-0 bg-primary-container rounded-full -z-10 shadow-sm"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                  />
+                )}
                 {filter === "All" ? "All Collections" : filter}
               </button>
             ))}
@@ -113,25 +133,116 @@ export default function Collections() {
               <option>Price: Low to High</option>
             </select>
           </div>
-        </div>
+        </motion.div>
 
         {/* Asymmetric Bento Grid Gallery */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px] md:auto-rows-[400px]">
-          {filteredProducts.map((product) => {
-            if (product.size === "large") {
+        <motion.div 
+          layout
+          className="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px] md:auto-rows-[400px]"
+        >
+          <AnimatePresence mode="popLayout">
+            {filteredProducts.map((product) => {
+              if (product.size === "large") {
+                return (
+                  <MotionLink
+                    layout
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.9 }}
+                    transition={{ type: "spring", stiffness: 200, damping: 20 }}
+                    key={product.id}
+                    href="/detail"
+                    whileHover={{ y: -8, scale: 1.01 }}
+                    className="md:col-span-8 row-span-1 md:row-span-2 relative group neomorphic-card bg-surface-container-lowest flex flex-col cursor-pointer text-left w-full h-full"
+                  >
+                    {product.tag && (
+                      <div className="absolute top-6 left-6 z-10">
+                        <span className="inline-block px-4 py-1.5 bg-primary/20 backdrop-blur-md text-primary font-label-md text-[10px] tracking-widest rounded-full uppercase border border-primary/10">
+                          {product.tag}
+                        </span>
+                      </div>
+                    )}
+                    <div className="flex-grow relative overflow-hidden image-zoom-hover">
+                      <img
+                        alt={product.name}
+                        className="absolute inset-0 w-full h-full object-cover"
+                        src={product.img}
+                      />
+                    </div>
+                    <div className="p-8 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/90 to-transparent absolute bottom-0 w-full z-20">
+                      <div className="flex justify-between items-end">
+                        <div>
+                          <p className="font-label-md text-xs text-secondary mb-2 tracking-wider">
+                            {product.collection}
+                          </p>
+                          <h3 className="font-headline-md text-3xl text-primary">
+                            {product.name}
+                          </h3>
+                        </div>
+                        <p className="font-body-lg text-xl text-on-surface-variant">
+                          {product.price}
+                        </p>
+                      </div>
+                    </div>
+                  </MotionLink>
+                );
+              }
+
+              if (product.size === "wide") {
+                return (
+                  <MotionLink
+                    layout
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.9 }}
+                    transition={{ type: "spring", stiffness: 200, damping: 20 }}
+                    key={product.id}
+                    href="/detail"
+                    whileHover={{ y: -8, scale: 1.01 }}
+                    className="md:col-span-8 relative group neomorphic-card bg-surface-container-lowest flex flex-col md:flex-row cursor-pointer text-left w-full h-full"
+                  >
+                    <div className="w-full md:w-1/2 relative overflow-hidden min-h-[250px] md:min-h-full image-zoom-hover">
+                      <img
+                        alt={product.name}
+                        className="absolute inset-0 w-full h-full object-cover"
+                        src={product.img}
+                      />
+                    </div>
+                    <div className="w-full md:w-1/2 p-8 flex flex-col justify-center bg-surface-container-lowest">
+                      <p className="font-label-md text-xs text-secondary mb-2 tracking-widest uppercase">
+                        {product.collection}
+                      </p>
+                      <h3 className="font-headline-lg-mobile md:font-headline-lg text-3xl text-primary mb-4">
+                        {product.name}
+                      </h3>
+                      <p className="font-body-md text-on-surface-variant mb-6 line-clamp-3">
+                        {product.desc}
+                      </p>
+                      <div className="flex items-center gap-4 mt-auto">
+                        <span className="font-headline-md text-2xl text-primary">
+                          {product.price}
+                        </span>
+                        <div className="ml-auto px-6 py-2.5 bg-gradient-to-b from-secondary-fixed to-secondary text-on-secondary font-label-md text-xs rounded-full shadow-[inset_0_2px_4px_rgba(255,255,255,0.3)] hover:opacity-90 transition-opacity">
+                          Discover
+                        </div>
+                      </div>
+                    </div>
+                  </MotionLink>
+                );
+              }
+
               return (
-                <Link
+                <MotionLink
+                  layout
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  transition={{ type: "spring", stiffness: 200, damping: 20 }}
                   key={product.id}
                   href="/detail"
-                  className="md:col-span-8 row-span-1 md:row-span-2 relative group neomorphic-card bg-surface-container-lowest flex flex-col cursor-pointer text-left"
+                  whileHover={{ y: -8, scale: 1.01 }}
+                  className="md:col-span-4 relative group neomorphic-card bg-surface-container-lowest flex flex-col cursor-pointer text-left w-full h-full"
                 >
-                  {product.tag && (
-                    <div className="absolute top-6 left-6 z-10">
-                      <span className="inline-block px-4 py-1.5 bg-primary/20 backdrop-blur-md text-primary font-label-md text-[10px] tracking-widest rounded-full uppercase border border-primary/10">
-                        {product.tag}
-                      </span>
-                    </div>
-                  )}
                   <div className="flex-grow relative overflow-hidden image-zoom-hover">
                     <img
                       alt={product.name}
@@ -139,92 +250,24 @@ export default function Collections() {
                       src={product.img}
                     />
                   </div>
-                  <div className="p-8 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/90 to-transparent absolute bottom-0 w-full z-20">
-                    <div className="flex justify-between items-end">
-                      <div>
-                        <p className="font-label-md text-xs text-secondary mb-2 tracking-wider">
-                          {product.collection}
-                        </p>
-                        <h3 className="font-headline-md text-3xl text-primary">
-                          {product.name}
-                        </h3>
-                      </div>
-                      <p className="font-body-lg text-xl text-on-surface-variant">
+                  <div className="p-6 bg-surface-container-lowest z-10 border-t border-white/30">
+                    <p className="font-label-md text-xs text-secondary mb-2 tracking-wider">
+                      {product.collection}
+                    </p>
+                    <div className="flex justify-between items-center">
+                      <h3 className="font-headline-md text-2xl text-primary">
+                        {product.name}
+                      </h3>
+                      <p className="font-body-md text-on-surface-variant">
                         {product.price}
                       </p>
                     </div>
                   </div>
-                </Link>
+                </MotionLink>
               );
-            }
-
-            if (product.size === "wide") {
-              return (
-                <Link
-                  key={product.id}
-                  href="/detail"
-                  className="md:col-span-8 relative group neomorphic-card bg-surface-container-lowest flex flex-col md:flex-row cursor-pointer text-left"
-                >
-                  <div className="w-full md:w-1/2 relative overflow-hidden min-h-[250px] md:min-h-full image-zoom-hover">
-                    <img
-                      alt={product.name}
-                      className="absolute inset-0 w-full h-full object-cover"
-                      src={product.img}
-                    />
-                  </div>
-                  <div className="w-full md:w-1/2 p-8 flex flex-col justify-center bg-surface-container-lowest">
-                    <p className="font-label-md text-xs text-secondary mb-2 tracking-widest uppercase">
-                      {product.collection}
-                    </p>
-                    <h3 className="font-headline-lg-mobile md:font-headline-lg text-3xl text-primary mb-4">
-                      {product.name}
-                    </h3>
-                    <p className="font-body-md text-on-surface-variant mb-6 line-clamp-3">
-                      {product.desc}
-                    </p>
-                    <div className="flex items-center gap-4 mt-auto">
-                      <span className="font-headline-md text-2xl text-primary">
-                        {product.price}
-                      </span>
-                      <div className="ml-auto px-6 py-2.5 bg-gradient-to-b from-secondary-fixed to-secondary text-on-secondary font-label-md text-xs rounded-full shadow-[inset_0_2px_4px_rgba(255,255,255,0.3)] hover:opacity-90 transition-opacity">
-                        Discover
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-              );
-            }
-
-            return (
-              <Link
-                key={product.id}
-                href="/detail"
-                className="md:col-span-4 relative group neomorphic-card bg-surface-container-lowest flex flex-col cursor-pointer text-left"
-              >
-                <div className="flex-grow relative overflow-hidden image-zoom-hover">
-                  <img
-                    alt={product.name}
-                    className="absolute inset-0 w-full h-full object-cover"
-                    src={product.img}
-                  />
-                </div>
-                <div className="p-6 bg-surface-container-lowest z-10 border-t border-white/30">
-                  <p className="font-label-md text-xs text-secondary mb-2 tracking-wider">
-                    {product.collection}
-                  </p>
-                  <div className="flex justify-between items-center">
-                    <h3 className="font-headline-md text-2xl text-primary">
-                      {product.name}
-                    </h3>
-                    <p className="font-body-md text-on-surface-variant">
-                      {product.price}
-                    </p>
-                  </div>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
+            })}
+          </AnimatePresence>
+        </motion.div>
 
         {/* Loading More Indicator */}
         <div className="mt-24 flex justify-center">

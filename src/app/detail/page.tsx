@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { motion, AnimatePresence } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -26,20 +27,32 @@ export default function Detail() {
     <>
       <Header />
 
-      <main className="pt-[140px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto">
+      <main className="pt-[140px] pb-section-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max mx-auto overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter min-h-[716px] items-center relative">
           
           {/* Abstract background spotlight */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-secondary-container/20 rounded-full blur-3xl -z-10 pointer-events-none mix-blend-multiply"></div>
           
           {/* Left: Product Image Area (Spans 7 columns) */}
-          <div className="lg:col-span-7 relative flex justify-center items-center h-full">
-            <div className="relative w-full max-w-[600px] aspect-[4/5] rounded-[32px] neomorphic-lift overflow-hidden group image-zoom-hover border border-primary/10">
-              <img
-                alt="Signature Necklace Main Image"
-                className="w-full h-full object-cover"
-                src={activeImage}
-              />
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+            className="lg:col-span-7 relative flex justify-center items-center h-full"
+          >
+            <div className="relative w-full max-w-[600px] aspect-[4/5] rounded-[32px] neomorphic-lift overflow-hidden group border border-primary/10">
+              <AnimatePresence mode="wait">
+                <motion.img
+                  key={activeImage}
+                  initial={{ opacity: 0, scale: 0.96 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.96 }}
+                  transition={{ duration: 0.3 }}
+                  alt="Signature Necklace Main Image"
+                  className="w-full h-full object-cover"
+                  src={activeImage}
+                />
+              </AnimatePresence>
               {/* Glassmorphic Tag */}
               <div className="absolute top-8 left-8 glass-panel px-4 py-2 rounded-full backdrop-blur-md bg-white/40">
                 <span className="font-label-md text-label-md text-primary tracking-[0.15em] uppercase text-xs">
@@ -51,7 +64,9 @@ export default function Detail() {
             {/* Floating Thumbnails Sidebar */}
             <div className="absolute -right-8 bottom-16 flex flex-col gap-4 hidden xl:flex">
               {images.map((img, index) => (
-                <button
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                   key={index}
                   onClick={() => setActiveImage(img)}
                   className={`w-20 h-24 rounded-xl neomorphic-lift border overflow-hidden cursor-pointer transition-all duration-300 ${
@@ -65,13 +80,18 @@ export default function Detail() {
                     src={img}
                     alt={`Necklace view ${index + 1}`}
                   />
-                </button>
+                </motion.button>
               ))}
             </div>
-          </div>
+          </motion.div>
 
           {/* Right: Product Details (Spans 5 columns) */}
-          <div className="lg:col-span-5 flex flex-col justify-center pl-0 lg:pl-12 pt-12 lg:pt-0">
+          <motion.div 
+            initial={{ opacity: 0, x: 40 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="lg:col-span-5 flex flex-col justify-center pl-0 lg:pl-12 pt-12 lg:pt-0"
+          >
             
             {/* Breadcrumb */}
             <div className="flex items-center gap-2 mb-6 text-on-surface-variant/60 font-label-md text-xs tracking-wider justify-center lg:justify-start">
@@ -122,15 +142,17 @@ export default function Detail() {
 
             {/* Actions */}
             <div className="flex flex-col gap-4">
-              <button
+              <motion.button
+                whileHover={{ scale: 1.015 }}
+                whileTap={{ scale: 0.985 }}
                 onClick={handleAddToBag}
-                className="w-full py-5 rounded-full rose-gold-gradient btn-glow text-on-secondary-fixed font-label-md text-label-md tracking-widest hover:scale-[1.02] active:scale-[0.98] transition-transform duration-300 flex items-center justify-center gap-3 cursor-pointer"
+                className="w-full py-5 rounded-full rose-gold-gradient btn-glow text-on-secondary-fixed font-label-md text-label-md tracking-widest transition-all duration-300 flex items-center justify-center gap-3 cursor-pointer"
               >
                 ADD TO BAG
                 <span className="material-symbols-outlined text-[18px]">
                   shopping_bag
                 </span>
-              </button>
+              </motion.button>
               
               <Link
                 href="/contact"
@@ -160,22 +182,27 @@ export default function Detail() {
               </div>
             </div>
 
-          </div>
+          </motion.div>
         </div>
       </main>
 
       <Footer />
 
       {/* Global Toast for Added to Bag */}
-      {showToast && (
-        <div
-          className="fixed bottom-8 left-1/2 -translate-x-1/2 bg-primary text-white px-8 py-4 rounded-full font-label-md text-xs tracking-wider flex items-center gap-3 shadow-lg z-50 transition-all duration-300"
-          style={{ animation: "slide-up 0.3s ease" }}
-        >
-          <span className="material-symbols-outlined text-lg">check_circle</span>
-          L&apos;Éclat Rose added to bag! ({bagCount} in bag)
-        </div>
-      )}
+      <AnimatePresence>
+        {showToast && (
+          <motion.div
+            initial={{ opacity: 0, y: 50, x: "-50%" }}
+            animate={{ opacity: 1, y: 0, x: "-50%" }}
+            exit={{ opacity: 0, y: 30, x: "-50%" }}
+            transition={{ type: "spring", stiffness: 350, damping: 25 }}
+            className="fixed bottom-8 left-1/2 bg-primary text-white px-8 py-4 rounded-full font-label-md text-xs tracking-wider flex items-center gap-3 shadow-lg z-50"
+          >
+            <span className="material-symbols-outlined text-lg">check_circle</span>
+            L&apos;Éclat Rose added to bag! ({bagCount} in bag)
+          </motion.div>
+        )}
+      </AnimatePresence>
     </>
   );
 }
